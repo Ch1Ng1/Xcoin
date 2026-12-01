@@ -1,37 +1,37 @@
 {
   "source": "Yahoo Finance (yfinance)",
   "method": "monthly average of daily close prices, USD, UTC calendar months",
-  "generated_at": "2026-11-01T03:12:27Z",
+  "generated_at": "2026-12-01T03:15:18Z",
   "coverage": {
     "BTC": {
       "first": "2022-01",
-      "last": "2026-10"
+      "last": "2026-11"
     },
     "ETH": {
       "first": "2022-01",
-      "last": "2026-10"
+      "last": "2026-11"
     },
     "SOL": {
       "first": "2022-01",
-      "last": "2026-10"
+      "last": "2026-11"
     },
     "XRP": {
       "first": "2022-01",
-      "last": "2026-10"
+      "last": "2026-11"
     },
     "DOGE": {
       "first": "2022-01",
-      "last": "2026-10"
+      "last": "2026-11"
     },
     "SHIB": {
       "first": "2022-01",
-      "last": "2026-10"
+      "last": "2026-11"
     },
     "QNT": {
       "first": "2022-01",
-      "last": "2026-10"
+      "last": "2026-11"
     }
   },
   "script": "scripts/update_price_data.py",
-  "commit": "22d3eecdd1bf4724d8e17e620a6de7fada6324fb"
+  "commit": "51af3a8467c0adf2cd5dfc4564e1c8f6e0e2a916"
 }
